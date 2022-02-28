@@ -1,4 +1,5 @@
 **Account Setup**
+
 1.1 Objective
 To set up things we need for the course.
 
@@ -15,7 +16,7 @@ Student repository and student wiki has been set up on github and links have bee
 1.4 Conclusions
 Account Set up has been finished.
 
-**Assignment 1*
+**Cleaning Dataset**
 
 2.1 Objective
 The major objective of this assignment was to identify the best dataset that meet the all stated requirements: (1) Be a (bulk) RNA-seq experiment (not microarray or single cell RNA-seq) that was run on human cells, (2) Contain the processed raw data available as counts, (3) Have a publication associated with it Have complete coverage, and (4) Be of high quality (i.e. contain many replicates, was conducted on mature platforms, and is fairly recent)
