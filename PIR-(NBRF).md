@@ -18,4 +18,8 @@ From its website https://proteininformationresource.org/cgi-bin/nbrfget?uid=DEHU
 
 ## 5.How is the data formatted and released? Does it exist in some sort of standard file format?
 
+PIR data is formatted in iProClass, PIRSF and PRO files.
+
 ## 6.What identifiers are associated with these annotations?
+
+Many identifiers such as protein names and IDs, taxonomies, gene names, key words, 
