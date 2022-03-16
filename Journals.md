@@ -48,3 +48,30 @@ The assessment provides a great chance of learning to work in R friendly environ
 [1] Grant, R. A., Morales-Nebreda, L., Markov, N. S., Swaminathan, S., Guzman, E. R., Abbott, D. A., ... & NU SCRIPT Study Investigators. (2020). Alveolitis in severe SARS-CoV-2 pneumonia is driven by self-sustaining circuits between infected alveolar macrophages and T cells. bioRxiv.
 [2] Zhu, Y., Davis, S., Stephens, R., Meltzer, P. S., & Chen, Y. (2008). GEOmetadb: powerful alternative search engine for the Gene Expression Omnibus. Bioinformatics, 24(23), 2798-2800.
 [3] Wickham, H., & Wickham, M. H. (2017). Package tidyverse. Easily Install and Load the ‘Tidyverse.
+
+### Differential Exression
+
+## 3.1 Objective
+The major objective of this Assignment is to find the differentially expressed genes from following study. 
+The dataset we selected is from this publication: Sharma A, Garcia G Jr, Wang Y, Plummer JT et al. Human iPSC-Derived Cardiomyocytes Are Susceptible to SARS-CoV-2 Infection. Cell Rep Med 2020 Jul 21;1(4):100052. PMID: 32835305. The data used for this assignment is the normalized count matrix from assignment #1.
+
+## 3.3 Procedure
+# 3.3.1 Identifying DEGs
+edgeR was used to identifying DEGs from the normalized count matrix. Since this study only contains two groups, so the design matrix for edgeR is simple, i.e., controls vs. treatments. glmQLFit function was used for fitting the model for finding DEGs. Two cutoffs were used for DEGs, FDR<0.05 with abs(logFC)>2. 
+# 3.3.2 DEG visualization
+After we obtained the DEGs, ggplot2 was used to generate a volcano plot for DEGs. In the volcano plot, up and down regulated genes were colored with red and green, respectively. 
+# 3.3.3 Heatmap of DEGs
+gplots and RColorBrewer were used to generate the heatmap of DEGs. Normalized reads counts of these genes were extracted from the input matrix, then a z-score were calculated for visualizing these DEGs in a heatmap. 
+# 3.3.4 GSEA
+biomaRt, tidyverse, clusterProfiler, org.Hs.eg.db were used to perform a GSEA with DEGs for finding significant GO terms. Same procedure was also applied to up-regulated genes and down-regulated genes, 
+# 3.3.5 Results
+In this assignment, we identified 831 DEGs with 423 down-regulated genes and 408 up-regulated genes, respectively. From the volcano plot, we can see that most of these DEGs have a logFC in the region between 2 and 4. Only a handful genes with a logFC larger than 6. The heatmap shows the clusters of DEGs. From the heatmap, we can clearly see that the control group is different from the treatment group. Some low expressed genes in control groups increased the gene expression in the treatment group, and vice versa. In the GESA analysis, 393 GO terms were significantly identified by all DEGs. However, when we only use the up-regulated genes, there is only 206 significant GO terms while no significant GO terms were identified with only the down-regulated genes. 
+# 3.3.6 Conclusion
+From this assignment, I learnt how to perform an analysis for identifying differentially expressed genes from a simple experiment design, i.e., control vs. treatment without any other confounding variable. In addition, I learn how to use ggplot and gplots to generate a volcano plot and heatmap to show the DEGs. Then, I obtained how to do a GSEA in R by using clusterProfiler and org.Hs.eg.db packages. The interesting part is when I used different genes to run the GSEA, the corresponding results are also different. In future, I would like to learn how to visualize the GSEA result in a proper way and discover the reason that caused the different GESA results when using different genes. 
+
+## 3.7 References
+1.	Wickham, H. (2016). ggplot2: elegant graphics for data analysis. springer.
+2.	Smedley, D., Haider, S., Ballester, B., Holland, R., London, D., Thorisson, G., & Kasprzyk, A. (2009). BioMart–biological queries made easy. BMC genomics, 10(1), 1-12.
+3.	Yu, G., Wang, L. G., Han, Y., & He, Q. Y. (2012). clusterProfiler: an R package for comparing biological themes among gene clusters. Omics: a journal of integrative biology, 16(5), 284-287.
+4.	Warnes, M. G. R., Bolker, B., Bonebakker, L., Gentleman, R., & Huber, W. (2016). Package ‘gplots’. Various R programming tools for plotting data.
+
