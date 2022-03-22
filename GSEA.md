@@ -25,11 +25,22 @@ Run GSEA with the parameters stated in the objectives as mentioned in the class.
 
 ## What is the top gene set returned for the Mesenchymal sub type?
 
+Hallmark Epithelial Mesenchymal Transition MSIGDB C2
+
 ### What is the top gene associated with this geneset?
+
+FBN1
 
 ### What is its p-value, ES, NES and FDR associated with it?
 
+p-value: 0.00
+ES: 0.86
+NES: 2.54
+FDR: 0.00
+
 ### How many genes in its leading edge?
+
+144
 
 ## What is the top gene set returned for the Immunoreactive sub type?
 
@@ -45,7 +56,7 @@ Run GSEA with the parameters stated in the objectives as mentioned in the class.
 
 ### Gene sets from the Bader Lab gene set collection from March 1, 2021 containing GO biological process, no IEA and pathways.
 
-Gene sets before March 1, 2021 are not up to date.
+Gene sets before March 1, 2021 are not up to date. 
 
 ### Maximum geneset size of 200.
 
@@ -53,7 +64,7 @@ Gene sets larger than 200 are not efficient to run.
 
 ### Minimum geneset size of 15.
 
-Gene sets smaller than 15 are not able for permutation.
+Gene sets smaller than 15 are not able for permutation. The data noise can also be increased to an unacceptable range when the sample size is too small.
 
 ### Gene set permutation.
 
