@@ -71,11 +71,11 @@ They are both ovarian cancer phenotypes, so good to compare.
 
 ### Gene sets from the Bader Lab gene set collection from March 1, 2021 containing GO biological process, no IEA and pathways.
 
-Gene sets before March 1, 2021 are not up to date. 
+Those gene sets are more robust. Gene sets from the Bader Lab that contain GOP biological process are compiled monthly. Gene sets after March 1, 2021 are more up to date. IEA is inferred from electronic annotation.
 
 ### Maximum geneset size of 200.
 
-Gene sets larger than 200 are not efficient to run.
+Gene sets larger than 200 are not efficient on running time since the program requires large memory.
 
 ### Minimum geneset size of 15.
 
@@ -83,6 +83,6 @@ Gene sets smaller than 15 are not able for permutation. The data noise can also 
 
 ### Gene set permutation.
 
-Used for statistical calculations.
+The running time of GSEA program is based on the number of permutations as mentioned in class.
 
 # Reference
