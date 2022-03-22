@@ -10,6 +10,7 @@ Answer the questions.
 # Duration
 
 Expected: 2 hours
+
 Actual: 2 hours
 
 # Procedure
@@ -20,11 +21,15 @@ Actual: 2 hours
 
 ## What is the top gene set returned for the Mesenchymal sub type?
 
+### What is the top gene associated with this geneset?
+
 ### What is its p-value, ES, NES and FDR associated with it?
 
 ### How many genes in its leading edge?
 
-## What is the top gene associated with this geneset?
+## What is the top gene set returned for the Immunoreactive sub type?
+
+### What is the top gene associated with this geneset?
 
 ### What is its p-value, ES, NES and FDR associated with it?
 
@@ -34,5 +39,14 @@ Actual: 2 hours
 
 ## Explain the reasons for using each of the above parameters.
 
+### Mesenchymal vs Immuno rank file
+
+### Gene sets from the Bader Lab gene set collection from March 1, 2021 containing GO biological process, no IEA and pathways.
+
+### Maximum geneset size of 200
+
+### Minimum geneset size of 15
+
+### Gene set permutation
 
 # Reference
