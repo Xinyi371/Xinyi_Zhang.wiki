@@ -1,4 +1,3 @@
-# **Annotation Resource ---- PIR(NBRF)**
 
 ## 1.What sort of data is it? What sort of information does it offer us?
 
