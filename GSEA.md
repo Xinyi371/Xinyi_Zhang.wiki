@@ -44,11 +44,22 @@ FDR: 0.00
 
 ## What is the top gene set returned for the Immunoreactive sub type?
 
+Hallmark Interferon Alpha Response MSIGDB C2
+
 ### What is the top gene associated with this geneset?
+
+PROCR
 
 ### What is its p-value, ES, NES and FDR associated with it?
 
+p-value: 0.00
+ES: -0.86
+NES: -2.94
+FDR: 0.00
+
 ### How many genes in its leading edge?
+
+80
 
 # Conclusion
 
