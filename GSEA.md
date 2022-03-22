@@ -79,4 +79,6 @@ Gene sets smaller than 15 are not able for permutation. The data noise can also 
 
 ### Gene set permutation.
 
+Used for statistical calculations.
+
 # Reference
