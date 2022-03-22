@@ -65,6 +65,10 @@ FDR: 0.00
 
 ## Explain the reasons for using each of the above parameters.
 
+### Mesenchymal vs Immuno rank file.
+
+They are both ovarian cancer phenotypes, so good to compare.
+
 ### Gene sets from the Bader Lab gene set collection from March 1, 2021 containing GO biological process, no IEA and pathways.
 
 Gene sets before March 1, 2021 are not up to date. 
