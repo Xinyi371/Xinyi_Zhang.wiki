@@ -39,13 +39,17 @@ Actual: 2 hours
 
 ## Explain the reasons for using each of the above parameters.
 
-### Mesenchymal vs Immuno rank file.
-
 ### Gene sets from the Bader Lab gene set collection from March 1, 2021 containing GO biological process, no IEA and pathways.
+
+Gene sets before March 1, 2021 are not up to date.
 
 ### Maximum geneset size of 200.
 
+Gene sets larger than 200 are not efficient to run.
+
 ### Minimum geneset size of 15.
+
+Gene sets smaller than 15 are not able for permutation.
 
 ### Gene set permutation.
 
