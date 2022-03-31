@@ -55,6 +55,11 @@ The assessment provides a great chance of learning to work in R friendly environ
 The major objective of this Assignment is to find the differentially expressed genes from following study. 
 The dataset we selected is from this publication: Sharma A, Garcia G Jr, Wang Y, Plummer JT et al. Human iPSC-Derived Cardiomyocytes Are Susceptible to SARS-CoV-2 Infection. Cell Rep Med 2020 Jul 21;1(4):100052. PMID: 32835305. The data used for this assignment is the normalized count matrix from assignment #1.
 
+## 3.2 Duration
+
+Estimated: 7h
+Actual: 8h
+
 ## 3.3 Procedure
 ### 3.3.1 Identifying DEGs
 edgeR was used to identifying DEGs from the normalized count matrix. Since this study only contains two groups, so the design matrix for edgeR is simple, i.e., controls vs. treatments. glmQLFit function was used for fitting the model for finding DEGs. Two cutoffs were used for DEGs, FDR<0.05 with abs(logFC)>2. 
@@ -75,3 +80,14 @@ From this assignment, I learnt how to perform an analysis for identifying differ
 3.	Yu, G., Wang, L. G., Han, Y., & He, Q. Y. (2012). clusterProfiler: an R package for comparing biological themes among gene clusters. Omics: a journal of integrative biology, 16(5), 284-287.
 4.	Warnes, M. G. R., Bolker, B., Bonebakker, L., Gentleman, R., & Huber, W. (2016). Package ‘gplots’. Various R programming tools for plotting data.
 
+# Non-Threshold Enrichment Analysis and Visualization
+
+## 4.1 Objective
+
+## 4.2 Duration
+
+Estimated: 9h
+Actual: 
+
+## 4.3 Procedure
+### 4.3.1 Read the paper carefully and follow the procedure part step by step to analyze the example data.
