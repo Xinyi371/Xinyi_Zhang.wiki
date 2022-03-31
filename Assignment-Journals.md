@@ -90,4 +90,5 @@ Estimated: 9h
 Actual: 
 
 ## 4.3 Procedure
-### 4.3.1 Read the paper carefully and follow the procedure part step by step to analyze the example data.
+### 4.3.1 Read and Practice
+Read the Nature Protocols paper carefully and follow the procedure part step by step to analyze the example data.
