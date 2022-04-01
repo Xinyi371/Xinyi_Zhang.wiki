@@ -84,11 +84,21 @@ From this assignment, I learnt how to perform an analysis for identifying differ
 
 ## 4.1 Objective
 
+Perform the non-thresholded gene set enrichment analysis using GSEA on the ranked gene list from last assignment (comes from GSE150392), then visualize it using Cytoscape and the Enrichment Map App, then provide insights on the results. 
+
+GSEA: * Summarized the result * Compare the result to the thresholded analysis result in A2 qualitatively. (Straight forward comparison or not? Why?) * Specify versions and cite methods and all resources. 
+Cytospace & EM:  * Make publication ready graphs. 
+Other: * Address all questions in the assignment instruction. * Hand in the .rmd file as well as the knitted .html file. * Briefly Summarize the previous results. * Create link to the html notebook on the readme on GitHub.
+
 ## 4.2 Duration
 
 Estimated: 9h
 Actual: 
 
 ## 4.3 Procedure
+
 ### 4.3.1 Read and Practice
-Read the Nature Protocols paper carefully and follow the procedure part step by step to analyze the example data.
+Read the Nature Protocols paper carefully and follow the procedure part step by step to analyze the example ovarian cancer data. Read the original paper and its relevant papers again to look for any missed information, especially in the method details and the graphs.
+
+### 4.3.2 
+
