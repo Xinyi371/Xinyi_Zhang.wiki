@@ -39,12 +39,14 @@ The dataset is downloaded and loaded by “get_raw (a function that downloads da
 For cleaning dataset, missing values are checked, and removed. The duplicated genes IDs are searched and not find any duplicates. After that outlier are identified using boxplots and removed.
 ### 2.4.5 Normalizing
 The normalization is checked by plotting the histograms and found that the some of the variables are not following normal distribution, and have skewed distribution, that’s why “logarithm” is used to make them normal.
-### 2.4.6 Results
+
+## 2.5 Results
 Overall, the dataset was pretty fine, as there were no missing values in the data, and no genes were duplicated, but the boxplots shows that there were some outliers in the data for variable “Number of SARS – Covid Cases”, and these were removed using boxplots, as first, I have identified the outliers then removed by filtering them. Before normalizing, I have plotted the results through histograms, and found the variables as skewed, that’s why I used “log”to make them approximately normal.
-### 2.4.7 Conclusion
+
+## 2.6 Conclusion
 The assessment provides a great chance of learning to work in R friendly environment, as I have done R – Coding, and formatted tables within R. Additionally, I have learned how to clean, normalize, and process the data using R, and the best thing I have learned is visualization of data through boxplots, and histogram. In future, I will try to extend the analysis using advanced tools in R.
 
-## 2.5 References
+## 2.7 References
 [1] Grant, R. A., Morales-Nebreda, L., Markov, N. S., Swaminathan, S., Guzman, E. R., Abbott, D. A., ... & NU SCRIPT Study Investigators. (2020). Alveolitis in severe SARS-CoV-2 pneumonia is driven by self-sustaining circuits between infected alveolar macrophages and T cells. bioRxiv.
 [2] Zhu, Y., Davis, S., Stephens, R., Meltzer, P. S., & Chen, Y. (2008). GEOmetadb: powerful alternative search engine for the Gene Expression Omnibus. Bioinformatics, 24(23), 2798-2800.
 [3] Wickham, H., & Wickham, M. H. (2017). Package tidyverse. Easily Install and Load the ‘Tidyverse.
@@ -69,12 +71,14 @@ After we obtained the DEGs, ggplot2 was used to generate a volcano plot for DEGs
 gplots and RColorBrewer were used to generate the heatmap of DEGs. Normalized reads counts of these genes were extracted from the input matrix, then a z-score were calculated for visualizing these DEGs in a heatmap. 
 ### 3.3.4 GSEA
 biomaRt, tidyverse, clusterProfiler, org.Hs.eg.db were used to perform a GSEA with DEGs for finding significant GO terms. Same procedure was also applied to up-regulated genes and down-regulated genes, 
-### 3.3.5 Results
+
+## 3.4 Results
 In this assignment, we identified 831 DEGs with 423 down-regulated genes and 408 up-regulated genes, respectively. From the volcano plot, we can see that most of these DEGs have a logFC in the region between 2 and 4. Only a handful genes with a logFC larger than 6. The heatmap shows the clusters of DEGs. From the heatmap, we can clearly see that the control group is different from the treatment group. Some low expressed genes in control groups increased the gene expression in the treatment group, and vice versa. In the GESA analysis, 393 GO terms were significantly identified by all DEGs. However, when we only use the up-regulated genes, there is only 206 significant GO terms while no significant GO terms were identified with only the down-regulated genes. 
-### 3.3.6 Conclusion
+
+## 3.5 Conclusion
 From this assignment, I learnt how to perform an analysis for identifying differentially expressed genes from a simple experiment design, i.e., control vs. treatment without any other confounding variable. In addition, I learn how to use ggplot and gplots to generate a volcano plot and heatmap to show the DEGs. Then, I obtained how to do a GSEA in R by using clusterProfiler and org.Hs.eg.db packages. The interesting part is when I used different genes to run the GSEA, the corresponding results are also different. In future, I would like to learn how to visualize the GSEA result in a proper way and discover the reason that caused the different GESA results when using different genes. 
 
-## 3.7 References
+## 3.6 References
 1.	Wickham, H. (2016). ggplot2: elegant graphics for data analysis. springer.
 2.	Smedley, D., Haider, S., Ballester, B., Holland, R., London, D., Thorisson, G., & Kasprzyk, A. (2009). BioMart–biological queries made easy. BMC genomics, 10(1), 1-12.
 3.	Yu, G., Wang, L. G., Han, Y., & He, Q. Y. (2012). clusterProfiler: an R package for comparing biological themes among gene clusters. Omics: a journal of integrative biology, 16(5), 284-287.
