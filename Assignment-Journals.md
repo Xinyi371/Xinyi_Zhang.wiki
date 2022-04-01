@@ -92,7 +92,17 @@ GSEA:
 * Specify versions and cite methods and all resources. 
 
 Cytospace & EM:  
+* Include a screenshot of your network prior to manual layout.
+* Number of nodes and edges in the resulting EM? All thresholds used to create this EM? 
+* Annotate your network and address the parameters used to annotate it. (Even if those are default parameters.)
 * Make publication ready graphs. 
+* Collapse your network to a theme network. 
+* Major themes present in this analysis? Do they fit with the model? Are there any novel pathways or themes?
+
+Interprations:
+* The results support conclusions or mechanism in the original paper? Results differ from the results from A2 thresholded methods?
+* Evidence(such as publications) to support some of the results that you see. How?
+* Chosen question.
 
 Other: 
 * Address all questions in the assignment instruction. 
