@@ -73,6 +73,7 @@ They are both ovarian cancer phenotypes, so good to compare.
 
 Those gene sets are more robust. Gene sets from the Bader Lab that contain GOP biological process are compiled monthly. Gene sets after March 1, 2021 are more up to date. IEA is inferred from electronic annotation, so gene sets with IEA have been annotated by other sources and are not 
 original.
+
 ### Maximum geneset size of 200.
 
 Gene sets larger than 200 are not efficient on running time since the program requires large memory.
@@ -86,3 +87,5 @@ Gene sets smaller than 15 are not able for permutation. The data noise can also 
 The running time of GSEA program is based on the number of permutations as mentioned in class. Also because we are using a range list instead of phenotype annotation which is not optimized for RNAseq data.
 
 # Reference
+
+Reimand, J., Isserlin, R., Voisin, V., Kucera, M., Tannus-Lopes, C., Rostamianfar, A., Wadi, L., Meyer, M., Wong, J., Xu, C., Merico, D., &amp; Bader, G. D. (2019). Pathway enrichment analysis and visualization of OMICS data using G:Profiler, GSEA, Cytoscape and EnrichmentMap. Nature Protocols, 14(2), 482–517. https://doi.org/10.1038/s41596-018-0103-9 
