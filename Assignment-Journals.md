@@ -117,7 +117,8 @@ Other:
 ## 4.2 Duration
 
 Estimated: 9h
-Actual: 
+
+Actual: 10h
 
 ## 4.3 Procedure
 
