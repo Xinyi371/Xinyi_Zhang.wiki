@@ -129,4 +129,5 @@ Read the Nature Protocols paper carefully and follow the procedure part step by 
 Load the up-regulated ranked data (by logFoldChange) together with the gene sets from the Bader Lab containing GO biological process, no IEA and pathways into GSEA. Adjust parameters such as analysis name, max and min gene set size, permutation, output folder, etc. Then click on the run button. Summarize the data, answer the questions according to the objective, and screenshot the figures.  
 
 ### 4.3.3 Perform Cytoscape Analysis
+Open the Cytoscape and the Enrichment Map, load the GSEA result data from last step. Adjust the parameters, such as FDR q-value, p-value, metric, edge similarity value and NES and record. Select all nodes and record the number, then deselect the nodes and select all edges, and record the number.
 
