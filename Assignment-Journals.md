@@ -124,9 +124,8 @@ Actual:
 ### 4.3.1 Read and Practice
 Read the Nature Protocols paper carefully and follow the procedure part step by step to analyze the example ovarian cancer data. Read the original paper and its relevant papers again to look for any missed information, especially in the method details and the graphs.
 
-### 4.3.2 Run GSEA
-Load the data ranked by logFC from small to large together with the supplementary 3 gmt file into GSEA. Adjust parameters such as analysis name, max and min gene set size, permutation, output folder, etc. Then click on the run button.
+### 4.3.2 Perform GSEA Analysis
+Load the up-regulated ranked data (by logFoldChange) together with the gene sets from the Bader Lab containing GO biological process, no IEA and pathways into GSEA. Adjust parameters such as analysis name, max and min gene set size, permutation, output folder, etc. Then click on the run button. Summarize the data, answer the questions according to the objective, and screenshot the figures.  
 
-### 4.3.3 Run Cytospace
-
+### 4.3.3 Perform Cytoscape Analysis
 
