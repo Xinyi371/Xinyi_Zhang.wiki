@@ -132,5 +132,9 @@ Load the up-regulated ranked data (by logFoldChange) together with the gene sets
 Open the Cytoscape and the Enrichment Map, load the GSEA result data from last step. Adjust the parameters, such as FDR q-value, p-value, metric, edge similarity value and NES and record it. Select all nodes and record the number, then deselect the nodes and select all edges, and record the number. Download and open the AutoAnnotate application of Cytoscape, use the default parameters to annotate the map and record it. Use the AutoAnnotation to collapse the view for a publication ready figure and screenshot it.
 
 ### 4.3.4 Organizing
-Using Rmarkdown to organize works, add bibliography and knit.
+Using Rmarkdown to organize works (answers, tables, figures, legends, etc.), add bibliography file from google scholar and knit the rmarkdown file to html. Then submit.
+
+### 4.3.5 Reference
+![image](https://user-images.githubusercontent.com/29929046/161843103-b7d2d283-4221-4428-bea6-4e452ee602ca.png)
+
 
