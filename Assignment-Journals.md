@@ -116,7 +116,7 @@ Other:
 
 ## 4.2 Duration
 
-Estimated: 9h
+Estimated: 8h
 
 Actual: 10h
 
@@ -131,10 +131,24 @@ Load the up-regulated ranked data (by logFoldChange) together with the gene sets
 ### 4.3.3 Perform Cytoscape Analysis
 Open the Cytoscape and the Enrichment Map, load the GSEA result data from last step. Adjust the parameters, such as FDR q-value, p-value, metric, edge similarity value and NES and record it. Select all nodes and record the number, then deselect the nodes and select all edges, and record the number. Download and open the AutoAnnotate application of Cytoscape, use the default parameters to annotate the map and record it. Use the AutoAnnotation to collapse the view for a publication ready figure and screenshot it.
 
-### 4.3.4 Organizing
-Using Rmarkdown to organize works (answers, tables, figures, legends, etc.), add bibliography file from google scholar and knit the rmarkdown file to html. Then submit.
+### 4.3.4 Interoperation
+Search on GEO and Google Scholar for supporting materials. Study on the themes, and the transcription factors, microRNAs, drugs related to the  network. Cite all the references.
 
-### 4.3.5 Reference
+### 4.3.5 Organizing
+Using Rmarkdown to organize works (answers, tables, figures, legends, etc.), add bibliography using bibtex from google scholar and knit the Rmarkdown file to html. Then submit.
+
+
+## 4.4 Conclusion
+
+The Cytoscape crashed several times and sometimes it shows double on the annotation. I learned to close the whole app and redo. Once I couldn't find the Enrichment App, but then learned from Prof.Isserlin where it is. 
+<img width="207" alt="截屏2022-04-06 下午3 33 52" src="https://user-images.githubusercontent.com/29929046/162054942-911e7faa-4483-4ca7-bf4a-c37acd458bb9.png">
+
+Took a little bit of time adjusting the font size and scale to make it proper.
+
+There was another unpublished paper prior to the original Cell paper, but not very informative. Took long time reading it carefully while there wasn't any bioinformatic related part in it.
+
+
+## 4.5 Reference
 ![image](https://user-images.githubusercontent.com/29929046/161843296-3f592398-f9f1-49b7-8d72-98f0cafddf13.png)
 
 
