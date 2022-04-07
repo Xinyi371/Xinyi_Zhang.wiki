@@ -193,13 +193,30 @@ Actual: 1.5h
 
 # Entry 5 - Revise the Work
 
+## Time
+
+Apr 6.
+
+## Duration
+
+Estimated: 2h
+Actual: 3h
+
 ## Procedure
 
 1. Added legends
-2. Added csl
+2. Revised citation. Added csl.
 
 ## Conclusion & Insights
 
 * A legend is different from a title!
 * You have to download the matching .csl file (The whole folder has been pulled and saved in BCB420 folder on desktop), and add the csl on Rmarkdown.
+* Add link-citations: yes on the top to link citations.
+
+<img width="327" alt="截屏2022-04-07 下午7 03 09" src="https://user-images.githubusercontent.com/29929046/162333324-89a04b1e-87aa-432a-a77d-cc594d45202c.png">
+
+* YOU HAVE TO ADD IN-TEXT CITATION PROPERLY TO MAKE IT WORK
+
+<img width="518" alt="截屏2022-04-07 下午7 04 41" src="https://user-images.githubusercontent.com/29929046/162333482-918a15f0-8076-4344-95c1-51a585059d94.png">
+
 
