@@ -195,3 +195,11 @@ Actual: 1.5h
 
 ## Procedure
 
+1. Added legends
+2. Added csl
+
+## Conclusion & Insights
+
+* A legend is different from a title!
+* You have to download the matching .csl file (The whole folder has been pulled and saved in BCB420 folder on desktop), and add the csl on Rmarkdown.
+
