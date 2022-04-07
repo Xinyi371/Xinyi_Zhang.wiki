@@ -71,7 +71,7 @@ N.A.
 
 ## Objective
 
-Perform the non-thresholded gene set enrichment analysis using GSEA on the ranked gene list from last assignment (comes from GSE150392), then visualize it using Cytoscape and the Enrichment Map App, then provide insights on the results.
+Perform the non-thresholded gene set enrichment analysis using GSEA on the ranked gene list from last assignment (comes from GSE150392)
 
 * Summarized the result
 * Compare the result to the thresholded analysis result in A2 qualitatively. (Straight forward comparison or not? Why?)
@@ -105,7 +105,38 @@ Actual: 3h
 * The result can be found on the repo.
 
 
-# Entry 3 -
+# Entry 3 - Perform Cytoscape Analysis
+
+Visualize it using Cytoscape and the Enrichment Map App
+
+* Include a screenshot of your network prior to manual layout.
+* Number of nodes and edges in the resulting EM? All thresholds used to create this EM?
+* Annotate your network and address the parameters used to annotate it. (Even if those are default parameters.)
+* Make publication ready graphs.
+* Collapse your network to a theme network.
+* Major themes present in this analysis? Do they fit with the model? Are there any novel pathways or themes?
+
+Record everything roughly including links in the draft document.
+
+## Time
+
+Apr. 1 - Apr. 2
+
+## Duration
+
+Estimated: 5h
+Actual: 5h
+
+## Procedure
+
+
+
+
+## Conclusion & Insights
+
+* Thought about which criteria should be used to rank. Finally chose logFC since the original paper chose to use logFC.
+* The summarizing table was too long to be screenshot. I put the html link into the draft. _(To be figured out)_
+* The result can be found on the repo.
 
 # Entry 4 - 
 
