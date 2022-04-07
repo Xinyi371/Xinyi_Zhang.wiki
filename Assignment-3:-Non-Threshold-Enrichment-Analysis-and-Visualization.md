@@ -58,6 +58,9 @@ N.A.
 * Java should be installed prior to the analysis, since GSEA relies on Java very much.
 * The nature protocol paper is very informative on the whole process. It teaches you step by step with many useful details. Should always look back to the paper when doing the actual assignment.
 * It is not allowed to change the phenotype name in GSEA, you are only allowed to use na_pos and na_neg. Extra labelling might be required when doing the actual analysis.
+* Remember to select no_collapse here !! The chip platform should be left blank. This new GSEA version is slightly different from the one used in the paper.
+<img width="738" alt="截屏2022-04-07 下午4 20 13" src="https://user-images.githubusercontent.com/29929046/162289373-a5be7d16-6f37-4dbc-8ad8-6a89c1104531.png">
+
 * Once I couldn't find the Enrichment App, but then learned where it is.
 <img width="207" alt="截屏2022-04-06 下午3 33 52" src="https://user-images.githubusercontent.com/29929046/162286760-6fa0b715-a3b4-4f06-9e01-92b168f8412e.png">
 
@@ -85,13 +88,18 @@ Actual: 3h
 
 ## Procedure
 
-* Load the up-regulated ranked data (by logFoldChange) together with the gene sets from the Bader Lab containing GO biological process, no IEA and pathways into GSEA. Adjust parameters such as analysis name, max and min gene set size, permutation, output folder, etc. Then click on the run button. Summarize the data, answer the questions according to the objective, and screenshot the figures.
+* Read the original paper from the [GEO page](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE150392)
+* Summarize the data from the last assignment
+* Load the up-regulated ranked data (by logFoldChange) together with the gene sets from the Bader Lab containing GO biological process, no IEA and pathways into GSEA. 
+* Adjust parameters such as analysis name, max and min gene set size, permutation, output folder, etc. Then click on the run button. 
+* Summarize the data, answer the questions according to the objective, and screenshot the figures.
+* Record everything in the draft document, including html link to the result and data.
 
 
 ## Conclusion & Insights
 
-* The nature protocol paper is very informative on the whole process. It teaches you step by step with many useful details. Should always look back to the paper when doing the actual assignment.
-* It is not allowed to change the phenotype name in GSEA, you are only allowed to use na_pos and na_neg. Extra labelling might be required when doing the actual analysis.
+* Thought about which criteria should be used to rank. Finally chose logFC since the original paper chose to use logFC.
+* The summarizing table was too long to be screenshot. I put the html link into the draft. _(To be figured out)_
 * The Cytoscape crashed several times and sometimes it shows double on the annotation. I learned to close the whole app and redo. Once I couldn't find the Enrichment App, but then learned where it is.
 <img width="207" alt="截屏2022-04-06 下午3 33 52" src="https://user-images.githubusercontent.com/29929046/162286760-6fa0b715-a3b4-4f06-9e01-92b168f8412e.png">
 
