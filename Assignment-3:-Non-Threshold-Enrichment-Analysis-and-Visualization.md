@@ -34,8 +34,68 @@ Other:
 ## Objective
 
 To get prepared before doing the whole assignment.
+1. Review course material
+2. Read relevant papers
+3. Run the example data using Cytoscape, EM and AutoAnnotation
 
-# Entry 2 - 
+## Time
+
+Mar. 23 - Mar. 29
+
+## Duration
+
+N.A.
+
+## Procedure
+
+* Look at the course slides about GSEA, Cytoscape and the Enrichment Map. 
+* Read the [Pathway enrichment analysis and visualization of omics data using g:Profiler, GSEA, Cytoscape and EnrichmentMap](https://q.utoronto.ca/courses/248455/files/18120902/download?download_frd=1) paper and the [Gene set enrichment analysis: A knowledge-based approach for interpreting genome-wide expression profiles](https://q.utoronto.ca/courses/248455/files/18120909/download?download_frd=1) paper.
+* Make sure GSEA, Cytoscape, Enrichment is downloaded and installed properly. Then run the example [Mesenchymal vs Immuno rank file](https://github.com/bcb420-2020/Student_Wiki/blob/master/MesenvsImmuno_RNASeq_ranks.rnk) data downloaded from the Bader Lab.  
+
+
+## Conclusion & Insights
+
+* Java should be installed prior to the analysis, since GSEA relies on Java very much.
+* The nature protocol paper is very informative on the whole process. It teaches you step by step with many useful details. Should always look back to the paper when doing the actual assignment.
+* It is not allowed to change the phenotype name in GSEA, you are only allowed to use na_pos and na_neg. Extra labelling might be required when doing the actual analysis.
+* Once I couldn't find the Enrichment App, but then learned where it is.
+<img width="207" alt="截屏2022-04-06 下午3 33 52" src="https://user-images.githubusercontent.com/29929046/162286760-6fa0b715-a3b4-4f06-9e01-92b168f8412e.png">
+
+
+# Entry 2 - Perform GSEA Analysis
+
+## Objective
+
+Perform the non-thresholded gene set enrichment analysis using GSEA on the ranked gene list from last assignment (comes from GSE150392), then visualize it using Cytoscape and the Enrichment Map App, then provide insights on the results.
+
+* Summarized the result
+* Compare the result to the thresholded analysis result in A2 qualitatively. (Straight forward comparison or not? Why?)
+* Specify versions and cite methods and all resources.
+
+Record everything roughly including links in the draft document.
+
+## Time
+
+Mar. 30 - Mar. 31
+
+## Duration
+
+Estimated: 3h
+Actual: 3h
+
+## Procedure
+
+* Load the up-regulated ranked data (by logFoldChange) together with the gene sets from the Bader Lab containing GO biological process, no IEA and pathways into GSEA. Adjust parameters such as analysis name, max and min gene set size, permutation, output folder, etc. Then click on the run button. Summarize the data, answer the questions according to the objective, and screenshot the figures.
+
+
+## Conclusion & Insights
+
+* The nature protocol paper is very informative on the whole process. It teaches you step by step with many useful details. Should always look back to the paper when doing the actual assignment.
+* It is not allowed to change the phenotype name in GSEA, you are only allowed to use na_pos and na_neg. Extra labelling might be required when doing the actual analysis.
+* The Cytoscape crashed several times and sometimes it shows double on the annotation. I learned to close the whole app and redo. Once I couldn't find the Enrichment App, but then learned where it is.
+<img width="207" alt="截屏2022-04-06 下午3 33 52" src="https://user-images.githubusercontent.com/29929046/162286760-6fa0b715-a3b4-4f06-9e01-92b168f8412e.png">
+
+
 
 # Entry 3 -
 
