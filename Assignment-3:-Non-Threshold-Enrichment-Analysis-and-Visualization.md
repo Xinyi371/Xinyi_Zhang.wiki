@@ -107,6 +107,8 @@ Actual: 3h
 
 # Entry 3 - Perform Cytoscape Analysis
 
+## Objective
+
 Visualize it using Cytoscape and the Enrichment Map App
 
 * Include a screenshot of your network prior to manual layout.
@@ -129,11 +131,11 @@ Actual: 5h
 
 ## Procedure
 
-* Open the Cytoscape and the Enrichment Map, load the GSEA result data from last step. 
-* Adjust the parameters, such as FDR q-value, p-value, metric, edge similarity value and NES and record it. 
-* Select all nodes and record the number, then deselect the nodes and select all edges, and record the number. 
-* Download and open the AutoAnnotate application of Cytoscape, use the default parameters to annotate the map and record it. 
-* Use the AutoAnnotation to collapse the view for a publication ready figure and screenshot it.
+1. Open the Cytoscape and the Enrichment Map, load the GSEA result data from last step. 
+2. Adjust the parameters, such as FDR q-value, p-value, metric, edge similarity value and NES and record it. 
+3. Select all nodes and record the number, then deselect the nodes and select all edges, and record the number. 
+4. Download and open the AutoAnnotate application of Cytoscape, use the default parameters to annotate the map and record it. 
+5. Use the AutoAnnotation to collapse the view for a publication ready figure and screenshot it.
 
 
 ## Conclusion & Insights
@@ -150,11 +152,46 @@ Actual: 5h
 
 <img width="237" alt="annotation parameters" src="https://user-images.githubusercontent.com/29929046/162294070-e67977f5-ff09-4723-8690-e02a4ccc4b0c.png">
 
+
 * 1/2 will be a good scale when collapsing.
 
 <img width="268" alt="截屏2022-04-07 下午4 48 02" src="https://user-images.githubusercontent.com/29929046/162298111-d5661777-f575-41b7-9fe0-d3e85149c82d.png">
 
 
-# Entry 4 - 
+# Entry 4 - Organizing
 
-# Entry 5 -
+## Objective
+
+Make and initial submission.
+Organize all works on Rmarkdown and knit it to html.
+* Add figures, legends and tables
+* Organize words
+* Add bibliography
+
+## Time
+
+Apr. 3 - Apr. 4
+
+## Duration
+
+Estimated: 1h
+Actual: 1.5h
+
+## Procedure
+
+1. Using Rmarkdown to organize works (answers, tables, figures, legends, etc.)
+2. Add bibliography using bibtex from google scholar and knit the Rmarkdown file to html. 
+3. Submit html, rmd, bib and the folder.
+
+## Conclusion & Insights
+
+* Have to use the Bibtex for the assignment: 
+> Go to google scholar, search for the article, click on the "cite", choose bibtex, then copy and paste. 
+> Create a new file in R studio and change the extension to .bib.
+> Add the name of the .bib to the top like this (example according to rmd file on the repo)
+* Photoshoped the long table graph to a long graph.
+
+# Entry 5 - Revise the Work
+
+## Procedure
+
