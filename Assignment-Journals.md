@@ -149,7 +149,125 @@ There was another unpublished paper prior to the original Cell paper, but not ve
 
 
 ## 4.5 Reference
-![image](https://user-images.githubusercontent.com/29929046/161843296-3f592398-f9f1-49b7-8d72-98f0cafddf13.png)
+@article{subramanian2005gene,
+  title={Gene set enrichment analysis: a knowledge-based approach for interpreting genome-wide expression profiles},
+  author={Subramanian, Aravind and Tamayo, Pablo and Mootha, Vamsi K and Mukherjee, Sayan and Ebert, Benjamin L and Gillette, Michael A and Paulovich, Amanda and Pomeroy, Scott L and Golub, Todd R and Lander, Eric S and others},
+  journal={Proceedings of the National Academy of Sciences},
+  volume={102},
+  number={43},
+  pages={15545--15550},
+  year={2005},
+  publisher={National Acad Sciences}
+}
+
+@article{mootha2003pgc,
+  title={PGC-1$\alpha$-responsive genes involved in oxidative phosphorylation are coordinately downregulated in human diabetes},
+  author={Mootha, Vamsi K and Lindgren, Cecilia M and Eriksson, Karl-Fredrik and Subramanian, Aravind and Sihag, Smita and Lehar, Joseph and Puigserver, Pere and Carlsson, Emma and Ridderstr{\aa}le, Martin and Laurila, Esa and others},
+  journal={Nature genetics},
+  volume={34},
+  number={3},
+  pages={267--273},
+  year={2003},
+  publisher={Nature Publishing Group}
+}
+
+@article{liberzon2011molecular,
+  title={Molecular signatures database (MSigDB) 3.0},
+  author={Liberzon, Arthur and Subramanian, Aravind and Pinchback, Reid and Thorvaldsd{\'o}ttir, Helga and Tamayo, Pablo and Mesirov, Jill P},
+  journal={Bioinformatics},
+  volume={27},
+  number={12},
+  pages={1739--1740},
+  year={2011},
+  publisher={Oxford University Press}
+}
+
+@article{liberzon2015molecular,
+  title={The molecular signatures database hallmark gene set collection},
+  author={Liberzon, Arthur and Birger, Chet and Thorvaldsd{\'o}ttir, Helga and Ghandi, Mahmoud and Mesirov, Jill P and Tamayo, Pablo},
+  journal={Cell systems},
+  volume={1},
+  number={6},
+  pages={417--425},
+  year={2015},
+  publisher={Elsevier}
+}
+
+@article{merico2010enrichment,
+  title={Enrichment map: a network-based method for gene-set enrichment visualization and interpretation},
+  author={Merico, Daniele and Isserlin, Ruth and Stueker, Oliver and Emili, Andrew and Bader, Gary D},
+  journal={PloS one},
+  volume={5},
+  number={11},
+  pages={e13984},
+  year={2010},
+  publisher={Public Library of Science San Francisco, USA}
+}
+
+@article{reimand2019pathway,
+  title={Pathway enrichment analysis and visualization of omics data using g: Profiler, GSEA, Cytoscape and EnrichmentMap},
+  author={Reimand, J{\"u}ri and Isserlin, Ruth and Voisin, Veronique and Kucera, Mike and Tannus-Lopes, Christian and Rostamianfar, Asha and Wadi, Lina and Meyer, Mona and Wong, Jeff and Xu, Changjiang and others},
+  journal={Nature protocols},
+  volume={14},
+  number={2},
+  pages={482--517},
+  year={2019},
+  publisher={Nature Publishing Group}
+}
+
+@article{sharma2020human,
+  title={Human iPSC-derived cardiomyocytes are susceptible to SARS-CoV-2 infection},
+  author={Sharma, Arun and Garcia Jr, Gustavo and Wang, Yizhou and Plummer, Jasmine T and Morizono, Kouki and Arumugaswami, Vaithilingaraja and Svendsen, Clive N},
+  journal={Cell Reports Medicine},
+  volume={1},
+  number={4},
+  pages={100052},
+  year={2020},
+  publisher={Elsevier}
+}
+
+@article{shannon2003cytoscape,
+  title={Cytoscape: a software environment for integrated models of biomolecular interaction networks},
+  author={Shannon, Paul and Markiel, Andrew and Ozier, Owen and Baliga, Nitin S and Wang, Jonathan T and Ramage, Daniel and Amin, Nada and Schwikowski, Benno and Ideker, Trey},
+  journal={Genome research},
+  volume={13},
+  number={11},
+  pages={2498--2504},
+  year={2003},
+  publisher={Cold Spring Harbor Lab}
+}
+
+@article{kumar2021disease,
+  title={Disease Modeling and Disease Gene Discovery in Cardiomyopathies: A Molecular Study of Induced Pluripotent Stem Cell Generated Cardiomyocytes},
+  author={Kumar, Satish and Curran, Joanne E and Kumar, Kashish and DeLeon, Erica and Leandro, Ana C and Peralta, Juan and Williams-Blangero, Sarah and Blangero, John},
+  journal={International journal of molecular sciences},
+  volume={22},
+  number={7},
+  pages={3311},
+  year={2021},
+  publisher={Multidisciplinary Digital Publishing Institute}
+}
+
+@article{perez2021sars,
+  title={SARS-CoV-2 infection of human iPSC--derived cardiac cells reflects cytopathic features in hearts of patients with COVID-19},
+  author={Perez-Bermejo, Juan A and Kang, Serah and Rockwood, Sarah J and Simoneau, Camille R and Joy, David A and Silva, Ana C and Ramadoss, Gokul N and Flanigan, Will R and Fozouni, Parinaz and Li, Huihui and others},
+  journal={Science translational medicine},
+  volume={13},
+  number={590},
+  pages={eabf7872},
+  year={2021},
+  publisher={American Association for the Advancement of Science}
+}
+
+@article{filatov1999troponin,
+  title={Troponin: structure, properties, and mechanism of functioning},
+  author={Filatov, VL and Katrukha, AG and Bulargina, TV and Gusev, NB},
+  journal={Biochemistry c/c of Biokhimiia},
+  volume={64},
+  pages={969--985},
+  year={1999},
+  publisher={PLENUM PUBLISHING CORPORATION}
+}
 
 
 
