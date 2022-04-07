@@ -140,13 +140,18 @@ Actual: 5h
 
 * Do not put multiple folders in the GSEA result folder, otherwise the Cytoscape will not be able to identify which one to use.
 * To get the number of edges and nodes, use select nodes(edges) and unselect nodes(edges) function on the menu bar.
+
 <img width="609" alt="截屏2022-04-07 下午4 46 06" src="https://user-images.githubusercontent.com/29929046/162297175-a752740a-3db1-4c03-afed-9c878b38e1de.png">
+
 * Have to download the AutoAnnotation prior to the annotation.
 * The Cytoscape crashed several times and sometimes it shows double on the annotation. Closed the whole app and redo for several times. The result will be slightly different every time. 
 * Save the result or at least screenshot every time so that when it crashes or show doubles, you can always find the previous result.
 * Do not pay too much attention on this. It will be used mainly when preparing the publication ready figure to make the label clear.
+
 <img width="237" alt="annotation parameters" src="https://user-images.githubusercontent.com/29929046/162294070-e67977f5-ff09-4723-8690-e02a4ccc4b0c.png">
+
 * 1/2 will be a good scale when collapsing.
+
 <img width="268" alt="截屏2022-04-07 下午4 48 02" src="https://user-images.githubusercontent.com/29929046/162298111-d5661777-f575-41b7-9fe0-d3e85149c82d.png">
 
 
