@@ -129,14 +129,26 @@ Actual: 5h
 
 ## Procedure
 
-
+* Open the Cytoscape and the Enrichment Map, load the GSEA result data from last step. 
+* Adjust the parameters, such as FDR q-value, p-value, metric, edge similarity value and NES and record it. 
+* Select all nodes and record the number, then deselect the nodes and select all edges, and record the number. 
+* Download and open the AutoAnnotate application of Cytoscape, use the default parameters to annotate the map and record it. 
+* Use the AutoAnnotation to collapse the view for a publication ready figure and screenshot it.
 
 
 ## Conclusion & Insights
 
-* Thought about which criteria should be used to rank. Finally chose logFC since the original paper chose to use logFC.
-* The summarizing table was too long to be screenshot. I put the html link into the draft. _(To be figured out)_
-* The result can be found on the repo.
+* Do not put multiple folders in the GSEA result folder, otherwise the Cytoscape will not be able to identify which one to use.
+* To get the number of edges and nodes, use select nodes(edges) and unselect nodes(edges) function on the menu bar.
+<img width="609" alt="截屏2022-04-07 下午4 46 06" src="https://user-images.githubusercontent.com/29929046/162297175-a752740a-3db1-4c03-afed-9c878b38e1de.png">
+* Have to download the AutoAnnotation prior to the annotation.
+* The Cytoscape crashed several times and sometimes it shows double on the annotation. Closed the whole app and redo for several times. The result will be slightly different every time. 
+* Save the result or at least screenshot every time so that when it crashes or show doubles, you can always find the previous result.
+* Do not pay too much attention on this. It will be used mainly when preparing the publication ready figure to make the label clear.
+<img width="237" alt="annotation parameters" src="https://user-images.githubusercontent.com/29929046/162294070-e67977f5-ff09-4723-8690-e02a4ccc4b0c.png">
+* 1/2 will be a good scale when collapsing.
+<img width="268" alt="截屏2022-04-07 下午4 48 02" src="https://user-images.githubusercontent.com/29929046/162298111-d5661777-f575-41b7-9fe0-d3e85149c82d.png">
+
 
 # Entry 4 - 
 
