@@ -1,3 +1,5 @@
+# Overall Objective
+
 Perform the non-thresholded gene set enrichment analysis using GSEA on the ranked gene list from last assignment (comes from GSE150392), then visualize it using Cytoscape and the Enrichment Map App, then provide insights on the results.
 
 GSEA:
@@ -100,9 +102,7 @@ Actual: 3h
 
 * Thought about which criteria should be used to rank. Finally chose logFC since the original paper chose to use logFC.
 * The summarizing table was too long to be screenshot. I put the html link into the draft. _(To be figured out)_
-* The Cytoscape crashed several times and sometimes it shows double on the annotation. I learned to close the whole app and redo. Once I couldn't find the Enrichment App, but then learned where it is.
-<img width="207" alt="截屏2022-04-06 下午3 33 52" src="https://user-images.githubusercontent.com/29929046/162286760-6fa0b715-a3b4-4f06-9e01-92b168f8412e.png">
-
+* The result can be found on the repo.
 
 
 # Entry 3 -
