@@ -232,6 +232,6 @@ BibDesk: A useful tool
 
 # Other Insights After the Assignment
 
-Should have used log_10(p-Value)*sin(FC) instead of logFC to rank for a more accurate result.
-
+* Should have used log_10(p-Value)*sin(FC) instead of logFC to rank for a more accurate result.
+* The enrichment result in the Virus group is much larger than that in the Mock group. Might be caused by not well completed data procession.
 
