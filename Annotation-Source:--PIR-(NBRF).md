@@ -16,6 +16,7 @@ Actual: 2h
 3. Went to their website through the link in the course slides. Answer questions according to their website and the course material.
 
 <img width="599" alt="截屏2022-04-07 下午9 54 09" src="https://user-images.githubusercontent.com/29929046/162347742-23e56ba7-eaa5-4f95-95b3-aaefdc3c6d19.png">
+
 (Informations in the "AboutPIR" section)
 
 4. Found the original paper on google scholar and roughly read it.
