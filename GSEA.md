@@ -3,12 +3,12 @@ _(This is a revised homework)_
 
 # Objective
 
-Perform a GSEA preranked analysis using given ranked list (mesenchymal genes with positive scores and immunoreactive with negative scores).
+* Perform a GSEA pre-ranked analysis using given ranked list (mesenchymal genes with positive scores and immunoreactive with negative scores).
+* Make sure GO biological process is applied, IEA and pathways are not contained.
+* The size of gene sets should between 15 and 200 with permutation.
+* Answer the questions.
 
-Make sure GO biological process is applied, IEA and pathways are not contained.
-The size of gene sets should between 15 and 200 with permutation.
-
-Answer the questions.
+The main goal of this assignment is to practice non-threshold enrichment analysis and to understand better on how it is different from the threshold enrichment.
 
 # Duration
 
@@ -104,6 +104,7 @@ Gene sets larger than 200 are not efficient on running time since the program re
 <img width="738" alt="截屏2022-04-07 下午4 20 13" src="https://user-images.githubusercontent.com/29929046/162360197-33632a6b-dab1-4a57-9e11-13801e745f73.png">
 
 * Better install the newest java version.
+* A good practice for the A3.
 
 # Reference
 
