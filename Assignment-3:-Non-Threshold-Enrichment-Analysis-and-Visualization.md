@@ -230,3 +230,8 @@ BibDesk: A useful tool
 <img width="802" alt="截屏2022-04-07 下午9 22 59" src="https://user-images.githubusercontent.com/29929046/162344854-5b24c8fb-5cdf-47e7-a78d-7addaea8d5c0.png">
 
 
+# Other Insights After the Assignment
+
+Should have used log_10(p-Value)*sin(FC) instead of logFC to rank for a more accurate result.
+
+
