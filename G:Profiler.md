@@ -19,15 +19,21 @@ Time taken: 1.5 hours
 # Result
 ## What is the top term returned in each data source?
 
-GO biological process: Immune system process Reactome: Immune System WikiPathways: TYROBP causal network in microglia.
+* GO biological process: Immune system process 
+* Reactome: Immune System 
+* WikiPathways: TYROBP causal network in microglia.
 
 ## How many genes are in each of the above genesets returned?
 
-Immune system process (GO biological process): 2748 Immune System (Reactome): 2041 TYROBP causal network in microglia (WikiPathways): 63
+* Immune system process (GO biological process): 2748 
+* Immune System (Reactome): 2041 
+* TYROBP causal network in microglia (WikiPathways): 63
 
 ## How many genes from our query are found in the above genesets?
 
-GO biological processes: 287 Reactome: 218 WikiPathways: 27
+* GO biological processes: 287 
+* Reactome: 218 
+* WikiPathways: 27
 
 ## Change g:profiler settings so that you limit the size of the returned genesets. Make sure the returned genesets are between 5 and 200 genes in size. Did that change the results?
 
