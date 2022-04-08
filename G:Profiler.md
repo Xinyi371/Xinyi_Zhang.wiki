@@ -6,11 +6,20 @@ _(This is a slightly revised journal entry)_
 * Perform a gene list enrichment analysis with given query set and parameters using G:Profiler.
 * Learn to use threshold gene enrichment analysis tool.
 
+
+# Time
+
+Date Started: Mar 19
+
+Date Ended: Mar 20
+
+
 # Duration
 
 Time estimated: 1 hour
 
 Time taken: 1.5 hours
+
 
 # Procedure
 
@@ -18,6 +27,7 @@ Time taken: 1.5 hours
 2. Select "GO biologoical process" for GO; select "Reactome" and "WikiPathways" for data source.
 3. Set Benjamini-Hochberg as significance threshold.
 4. Record the result and answer the questions.
+
 
 # Result
 ## What is the top term returned in each data source?
@@ -41,6 +51,7 @@ Time taken: 1.5 hours
 ## Change g:profiler settings so that you limit the size of the returned genesets. Make sure the returned genesets are between 5 and 200 genes in size. Did that change the results?
 
 Yes, the results of GO: biological proceses and Reactome changed, but wiki pathway didn't.
+
 
 # Conclusion
 
