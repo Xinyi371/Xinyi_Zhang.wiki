@@ -1,7 +1,8 @@
 # DGV -- Database of Genomic Variants
 
 [The source can be found here](http://dgv.tcag.ca/)
-[The original journal entry can be found here](https://github.com/Xinyi371/Xinyi_Zhang/wiki/Annotation-Source:--PIR-(NBRF))
+
+**[The original journal entry can be found here](https://github.com/Xinyi371/Xinyi_Zhang/wiki/Annotation-Source:--PIR-(NBRF))**
 
 ## Duration
 
