@@ -45,7 +45,8 @@ After the final release at December 2004, it had become a static source. So it's
 
 ## 5.How is the data formatted and released? Does it exist in some sort of standard file format?
 
-PIR data is formatted in iProClass, PIRSF and PRO files.
+* PIR data is formatted in iProClass, PIRSF and PRO files.
+* It can be distributed as flat formats such as NBRF, CODATA, XML, FASTA and SQL scripts.
 
 ## 6.What identifiers are associated with these annotations?
 
