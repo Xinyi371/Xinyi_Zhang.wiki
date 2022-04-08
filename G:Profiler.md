@@ -1,7 +1,7 @@
 # Objective
 
 * Perform a gene list enrichment analysis with given query set and parameters using G:Profiler.
-* Learn to use threshold gene enrichment analysis tool on the fly.
+* Learn to use threshold gene enrichment analysis tool.
 
 # Duration
 
@@ -14,6 +14,7 @@ Time taken: 1.5 hours
 1. Use the given gene list as input to run G:Profiler
 2. Select "GO biologoical process" for GO; select "Reactome" and "WikiPathways" for data source.
 3. Set Benjamini-Hochberg as significance threshold.
+4. Record the result and answer the questions.
 
 # Result
 ## What is the top term returned in each data source?
@@ -30,10 +31,10 @@ GO biological processes: 287 Reactome: 218 WikiPathways: 27
 
 ## Change g:profiler settings so that you limit the size of the returned genesets. Make sure the returned genesets are between 5 and 200 genes in size. Did that change the results?
 
-Yes, it did.
+Yes, the results of GO: biological proceses and Reactome changed, but wiki pathway didn't.
 
 # Conclusion
 
 ## Which of the 4 ovarian cancer expression subtypes do you think this list represents?
 
-Immunoreactive, differentiated, mesenchymal, and proliferative.
+The 4 sub-types are immunoreactive, differentiated, mesenchymal, and proliferative.
