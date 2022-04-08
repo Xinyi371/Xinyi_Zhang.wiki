@@ -55,8 +55,8 @@ The identifiers are PIR-PSD, SWISS-PROT,TrEMBL, RefSeq, GenPept, and PDB.
 
 # Discussion
 
-PIR is a great classical source. However, it has not been updated since 2004, which might be an issue.
-Also, it should be regarded as a proteome source. Will be finding another genome source and pay more attention to the guideline next time.
+* PIR is a great classical source. However, it has not been updated since 2004, which might be an issue.
+* Also, it should be regarded as a proteome source. Will be finding another genome source and pay more attention to the guideline next time.
 
 
 # References
