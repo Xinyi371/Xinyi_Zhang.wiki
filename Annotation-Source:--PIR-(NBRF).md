@@ -59,5 +59,7 @@ PIR is a great classical source. However, it has not been updated since 2004, wh
 
 
 # References
+
 Wadi, L., Meyer, M., Weiser, J., Stein, L. D., & Reimand, J. (2016). Impact of outdated gene annotations on pathway enrichment analysis. Nature methods, 13(9), 705-706.
+
 Wu, C. H., Yeh, L. S. L., Huang, H., Arminski, L., Castro-Alvear, J., Chen, Y., ... & Barker, W. C. (2003). The protein information resource. Nucleic acids research, 31(1), 345-347.
