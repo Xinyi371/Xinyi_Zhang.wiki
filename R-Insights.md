@@ -2,7 +2,7 @@
 
 Expected: 1h
 
-Actual:
+Actual: 0.5h
 
 ## Objective
 
