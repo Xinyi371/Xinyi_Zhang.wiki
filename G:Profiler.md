@@ -1,6 +1,7 @@
 # Objective
 
-Perform a gene list enrichment analysis with given query set and parameters using G:Profiler.
+* Perform a gene list enrichment analysis with given query set and parameters using G:Profiler.
+* Learn to use threshold gene enrichment analysis tool on the fly.
 
 # Duration
 
