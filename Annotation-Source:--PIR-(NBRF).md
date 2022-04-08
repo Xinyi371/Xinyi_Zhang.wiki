@@ -26,7 +26,9 @@ Actual: 2h
 
 ## 1.What sort of data is it? What sort of information does it offer us?
 
-Comprehensive, timely, non- redundant protein information with quality annotation and full classification.
+Comprehensive, timely, non- redundant protein information with quality annotation and full classification. It maintains an annotated protein database containing over 283 000 sequences covering the entire taxonomic range. (Wu et al., 2003) it also contains a bibliography
+system for literature searching, mapping, and user submission; a non-redundant reference database, and an integrated database of protein
+family, function, and structure information. (Wu et al., 2003)
 
 ## 2.When and where was is published?
 
@@ -39,7 +41,7 @@ After the final release at December 2004, it had become a static source. So it's
 ## 4.Where can I find this data?
 
 From its website https://proteininformationresource.org/cgi-bin/nbrfget?uid=DEHUA6
-Since it is currently maintained by UniProt Consortium, merged relevant UniProtKB and UniParc record(s) can also be found here. https://www.uniprot.org/uniparc/?query=DEHUA6
+Since it is currently maintained by UniProt Consortium, merged relevant UniProtKB and UniParc record(s) can also be found at UniProt. https://www.uniprot.org/uniparc/?query=DEHUA6
 
 ## 5.How is the data formatted and released? Does it exist in some sort of standard file format?
 
@@ -47,11 +49,12 @@ PIR data is formatted in iProClass, PIRSF and PRO files.
 
 ## 6.What identifiers are associated with these annotations?
 
-Many identifiers such as protein names and IDs, taxonomies, gene names, key words, 
+The identifiers are PIR-PSD, SWISS-PROT,TrEMBL, RefSeq, GenPept, and PDB.
 
 
 ## Discussion
 
+PIR is a great classical source. However, it has not been updated since 2004, which might be an issue.
 
 
 # References
