@@ -15,6 +15,7 @@ Date Ended: Mar 3
 # Duration
 
 Estimated: 2h
+
 Actual: 2h
 
 # Procedure
