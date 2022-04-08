@@ -86,6 +86,16 @@ Gene sets smaller than 15 are not able for permutation. The data noise can also 
 
 The running time of GSEA program is based on the number of permutations as mentioned in class. Also because we are using a range list instead of phenotype annotation which is not optimized for RNAseq data.
 
+# Discussion
+
+* The nature protocol paper is a very good source on the insights of GSEA and other down stream analysis. 
+* If the data set doesn't work, we can change the max to 500.
+* Need to select "No_Collapse" or it will fail. (This is different from the paper since it was in an early version.)
+
+<img width="738" alt="截屏2022-04-07 下午4 20 13" src="https://user-images.githubusercontent.com/29929046/162360197-33632a6b-dab1-4a57-9e11-13801e745f73.png">
+
+* Better install the newest java version.
+
 # Reference
 
 Reimand, J., Isserlin, R., Voisin, V., Kucera, M., Tannus-Lopes, C., Rostamianfar, A., Wadi, L., Meyer, M., Wong, J., Xu, C., Merico, D., &amp; Bader, G. D. (2019). 
