@@ -40,8 +40,8 @@ After the final release at December 2004, it had become a static source. So it's
 
 ## 4.Where can I find this data?
 
-From its website https://proteininformationresource.org/cgi-bin/nbrfget?uid=DEHUA6
-Since it is currently maintained by UniProt Consortium, merged relevant UniProtKB and UniParc record(s) can also be found at UniProt. https://www.uniprot.org/uniparc/?query=DEHUA6
+* From its website https://proteininformationresource.org/cgi-bin/nbrfget?uid=DEHUA6
+* Since it is currently maintained by UniProt Consortium, merged relevant UniProtKB and UniParc record(s) can also be found at UniProt. https://www.uniprot.org/uniparc/?query=DEHUA6
 
 ## 5.How is the data formatted and released? Does it exist in some sort of standard file format?
 
