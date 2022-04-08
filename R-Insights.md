@@ -4,6 +4,14 @@ Expected: 1h
 
 Actual: 0.5h
 
+
+## Time
+
+Date Started: Apr 8
+
+Date Ended: Apr 8
+
+
 ## Objective
 
 Refresh R skills and get prepared for future. Since it is a widely used tool in both Bioinformatics and statistics, it is important to always be progressing.
