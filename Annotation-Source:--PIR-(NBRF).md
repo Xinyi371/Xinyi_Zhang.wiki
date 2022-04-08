@@ -6,6 +6,12 @@ _(This is a revised homework)_
 
 Find an annotation data base of human genome.
 
+# Time
+
+Date Started: Mar 3
+
+Date Ended: Mar 3
+
 # Duration
 
 Estimated: 2h
