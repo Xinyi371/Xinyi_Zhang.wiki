@@ -7,11 +7,19 @@
 [The source can be found here](http://dgv.tcag.ca/)
 
 
+## Time
+
+Date Started: Apr 7
+
+Date Ended: Apr 8
+
+
 ## Duration
 
 Estimated: 1h
 
 Actual: 1h
+
 
 ## Questions
 
