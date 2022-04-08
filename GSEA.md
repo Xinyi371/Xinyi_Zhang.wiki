@@ -29,7 +29,7 @@ Hallmark Epithelial Mesenchymal Transition MSIGDB C2
 
 ### What is the top gene associated with this geneset?
 
-FBN1
+The top gene associated with this gene set is FBN1.
 
 ### What is its p-value, ES, NES and FDR associated with it?
 
@@ -44,11 +44,11 @@ FDR: 0.00
 
 ## What is the top gene set returned for the Immunoreactive sub type?
 
-Hallmark Interferon Alpha Response MSIGDB C2
+The top gene set returned is Hallmark Interferon Alpha Response MSIGDB C2.
 
 ### What is the top gene associated with this geneset?
 
-PROCR
+The top gene associated with this gene set is PROCR.
 
 ### What is its p-value, ES, NES and FDR associated with it?
 
@@ -67,11 +67,15 @@ FDR: 0.00
 
 ### Mesenchymal vs Immuno rank file.
 
-They are both ovarian cancer phenotypes, so good to compare.
+They are two contrast ovarian cancer phenotypes, so good to compare.
 
 ### Gene sets from the Bader Lab gene set collection from March 1, 2021 containing GO biological process, no IEA and pathways.
 
-Those gene sets are more robust. Gene sets from the Bader Lab that contain GOP biological process are compiled monthly. Gene sets after March 1, 2021 are more up to date. IEA is inferred from electronic annotation, so gene sets with IEA have been annotated by other sources and are not 
+Those gene sets are more robust. 
+> Gene sets from the Bader Lab that contain GOP biological process are compiled monthly. 
+> Gene sets after March 1, 2021 are more up to date. 
+> They are also updated frequently.
+> IEA is inferred from electronic annotation, so gene sets with IEA have been annotated by other sources and are not 
 original.
 
 ### Maximum geneset size of 200.
@@ -80,11 +84,13 @@ Gene sets larger than 200 are not efficient on running time since the program re
 
 ### Minimum geneset size of 15.
 
-Gene sets smaller than 15 are not able for permutation. The data noise can also be increased to an unacceptable range when the sample size is too small.
+* Gene sets smaller than 15 are not convenient for permutation. 
+* The data noise can also be increased to an unacceptable range when the sample size is too small.
 
 ### Gene set permutation.
 
-The running time of GSEA program is based on the number of permutations as mentioned in class. Also because we are using a range list instead of phenotype annotation which is not optimized for RNAseq data.
+* The running time of GSEA program is based on the number of permutations as mentioned in class. 
+* Also because we are using a range list instead of phenotype annotation which is not optimized for RNAseq data.
 
 # Discussion
 
