@@ -195,6 +195,10 @@ Actual: 1.5h
 
 # Entry 5 - Revise the Work
 
+## Objective
+
+Fix problems.
+
 ## Time
 
 Apr 6.
