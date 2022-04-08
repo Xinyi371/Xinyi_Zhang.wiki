@@ -30,6 +30,9 @@ Actual: 2 hours
 
 Hallmark Epithelial Mesenchymal Transition MSIGDB C2
 
+<img width="1421" alt="截屏2022-04-08 下午2 45 03" src="https://user-images.githubusercontent.com/29929046/162502741-f876e907-9f6d-4800-aec8-82bf9610d3f2.png">
+
+
 ### What is the top gene associated with this geneset?
 
 The top gene associated with this gene set is FBN1.
@@ -48,6 +51,9 @@ FDR: 0.00
 ## What is the top gene set returned for the Immunoreactive sub type?
 
 The top gene set returned is Hallmark Interferon Alpha Response MSIGDB C2.
+
+<img width="1399" alt="截屏2022-04-08 下午2 44 44" src="https://user-images.githubusercontent.com/29929046/162502778-75688b46-3526-4aea-b7fa-48fc10874ea5.png">
+
 
 ### What is the top gene associated with this geneset?
 
@@ -104,7 +110,8 @@ Gene sets larger than 200 are not efficient on running time since the program re
 <img width="738" alt="截屏2022-04-07 下午4 20 13" src="https://user-images.githubusercontent.com/29929046/162360197-33632a6b-dab1-4a57-9e11-13801e745f73.png">
 
 * Better install the newest java version.
-* A good practice for the A3.
+* Better create two empty folders one for input and the other one for result.
+* The result file can always be found as index.html in the result folder.
 
 # Reference
 
