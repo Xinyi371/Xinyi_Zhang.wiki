@@ -10,11 +10,9 @@ Time taken: 1.5 hours
 
 # Procedure
 
-Use the given gene list as input to run G:Profiler
-
-Select "GO biologoical process" for GO; select "Reactome" and "WikiPathways" for data source.
-
-Set Benjamini-Hochberg as significance threshold.
+1. Use the given gene list as input to run G:Profiler
+2. Select "GO biologoical process" for GO; select "Reactome" and "WikiPathways" for data source.
+3. Set Benjamini-Hochberg as significance threshold.
 
 # Result
 ## What is the top term returned in each data source?
