@@ -15,11 +15,11 @@ Actual: 2 hours
 
 # Procedure
 
-Download and install GSEA.
-
-Download the data files from the Bader Lab.
-
-Run GSEA with the parameters stated in the objectives as mentioned in the class.
+1. Download and install GSEA.
+2. Download the data files from the Bader Lab.
+3. Run GSEA with the parameters stated in the objectives as mentioned in the class.
+4. Click on the _Success!_ button and go to the index.html
+5. Look at the results carefully and record, answer questions.
 
 # Results
 
