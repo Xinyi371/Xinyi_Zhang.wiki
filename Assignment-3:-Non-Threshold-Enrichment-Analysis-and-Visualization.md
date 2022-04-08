@@ -235,3 +235,32 @@ BibDesk: A useful tool
 * Should have used log_10(p-Value)*sin(FC) instead of logFC to rank for a more accurate result.
 * The enrichment result in the Virus group is much larger than that in the Mock group. Might be caused by not well completed data procession.
 
+
+# Reference
+
+1. Sharma A, Garcia Jr G, Wang Y, Plummer JT, Morizono K, Arumugaswami V, et al. Human iPSC-derived cardiomyocytes are susceptible to sars-cov-2 infection. Cell Reports Medicine. 2020;1:100052.
+
+2. Xie Y. Knitr: A comprehensive tool for reproducible research in r. Implement Reprod Res. 2014;1:20.
+
+3. James DA, Falcon S. RSQLite: SQLite interface for r. R package version 011. 2011;1.
+
+4. Reimand J, Isserlin R, Voisin V, Kucera M, Tannus-Lopes C, Rostamianfar A, et al. Pathway enrichment analysis and visualization of omics data using g: Profiler, gsea, cytoscape and enrichmentmap. Nature protocols. 2019;14:482–517.
+
+5. Merico D, Isserlin R, Stueker O, Emili A, Bader GD. Enrichment map: A network-based method for gene-set enrichment visualization and interpretation. PloS one. 2010;5:e13984.
+
+6. Subramanian A, Tamayo P, Mootha VK, Mukherjee S, Ebert BL, Gillette MA, et al. Gene set enrichment analysis: A knowledge-based approach for interpreting genome-wide expression profiles. Proceedings of the National Academy of Sciences. 2005;102:15545–50.
+
+7. Mootha VK, Lindgren CM, Eriksson K-F, Subramanian A, Sihag S, Lehar J, et al. PGC-1α-responsive genes involved in oxidative phosphorylation are coordinately downregulated in human diabetes. Nature genetics. 2003;34:267–73.
+
+8. Liberzon A, Subramanian A, Pinchback R, Thorvaldsdóttir H, Tamayo P, Mesirov JP. Molecular signatures database (msigdb) 3.0. Bioinformatics. 2011;27:1739–40.
+
+9. Liberzon A, Birger C, Thorvaldsdóttir H, Ghandi M, Mesirov JP, Tamayo P. The molecular signatures database hallmark gene set collection. Cell systems. 2015;1:417–25.
+
+10. Shannon P, Markiel A, Ozier O, Baliga NS, Wang JT, Ramage D, et al. Cytoscape: A software environment for integrated models of biomolecular interaction networks. Genome research. 2003;13:2498–504.
+
+11. Kumar S, Curran JE, Kumar K, DeLeon E, Leandro AC, Peralta J, et al. Disease modeling and disease gene discovery in cardiomyopathies: A molecular study of induced pluripotent stem cell generated cardiomyocytes. International journal of molecular sciences. 2021;22:3311.
+
+12. Perez-Bermejo JA, Kang S, Rockwood SJ, Simoneau CR, Joy DA, Silva AC, et al. SARS-cov-2 infection of human iPSC–derived cardiac cells reflects cytopathic features in hearts of patients with covid-19. Science translational medicine. 2021;13:eabf7872.
+
+13. Filatov V, Katrukha A, Bulargina T, Gusev N. Troponin: Structure, properties, and mechanism of functioning. Biochemistry c/c of Biokhimiia. 1999;64:969–85.
+
